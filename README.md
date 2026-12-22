@@ -22,6 +22,12 @@ Vídeos corporativos, anuncios cinematográficos y visualizaciones 3D diseñadas
 
 > *Nota: GitHub no reproduce archivos `.mp4` alojados en el árbol del repositorio directamente dentro del README; la vista previa superior es un resumen animado del vídeo real. Haz clic en el enlace para ver o descargar el archivo completo con audio en Full HD 1080p 60 fps.*
 
+## Vídeos por sector (YouTube)
+
+| Hoteles | Restaurantes | Càmpings |
+| :---: | :---: | :---: |
+| <a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ"><img src="assets/poster-hotels.jpg" alt="Vídeo cinematográfico para hoteles" width="100%"></a><br>**Hoteles**<br><a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ">▶ Ver en YouTube (1:00)</a> | <a href="https://www.youtube.com/watch?v=nKQLC0uKWhU"><img src="assets/poster-restaurants.jpg" alt="Vídeo cinematográfico para restaurantes" width="100%"></a><br>**Restaurantes**<br><a href="https://www.youtube.com/watch?v=nKQLC0uKWhU">▶ Ver en YouTube (1:00)</a> | <a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ"><img src="assets/poster-campings.jpg" alt="Vídeo cinematográfico para càmpings" width="100%"></a><br>**Càmpings**<br><a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ">▶ Ver en YouTube (1:00)</a> |
+
 ## Escenas destacadas del showreel
 
 | | |
@@ -39,7 +45,7 @@ Más ejemplos y contacto en **[meridianset.com](https://meridianset.com)**.
 
 ## English Summary
 
-Bespoke **cinematic corporate videos and interactive 3D visualizations** for businesses — designed for tourism/camping bookings, real estate & construction pre-sales, architectural renders, and brand commercials. Click the showreel preview above to watch or download the full **1080p 60 fps MP4 (48 s)**.
+Bespoke **cinematic corporate videos and interactive 3D visualizations** for businesses — designed for hotels, restaurants, tourism/camping bookings, real estate & construction pre-sales, architectural renders, and brand commercials. Watch the 3 sector videos directly on **YouTube** above or click the showreel preview to download the full **1080p 60 fps MP4 (48 s)**.
 
 ---
 
